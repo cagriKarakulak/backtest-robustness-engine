@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Data and Results (Private cache & Backtest outputs)
+data_cache/
+results/
+*.parquet
+*.csv
+*.json
+*.txt
+!requirements.txt
+*.png
+*.pdf
+
+# Databases & Pickles
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+*.pickle
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

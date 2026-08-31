@@ -1,0 +1,14 @@
+matplotlib==3.11.0
+numba==0.64.0
+numpy==2.5.0
+optuna>=3.6.0
+pandas==3.0.3
+pyarrow>=10.0.0
+python-binance==1.0.28
+scipy==1.18.0
+seaborn==0.13.2
+scikit-learn>=1.5.0
+ta==0.11.0
+tqdm==4.67.1
+urllib3==2.7.0
+
